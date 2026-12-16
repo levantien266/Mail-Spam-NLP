@@ -1,0 +1,7 @@
+[
+  {"id":"university","lang":"vi","title":"Lịch học","icon":"book","subject":"Đổi phòng học môn Xử lý ngôn ngữ tự nhiên","body":"Chào cả lớp,\n\nBuổi học sáng thứ Tư sẽ chuyển sang phòng B204. Các bạn mang theo máy tính để thực hành và chuẩn bị phần trình bày của nhóm mình nhé.\n\nHẹn gặp các bạn trên lớp,\nMinh Anh"},
+  {"id":"prize","lang":"vi","title":"Trúng thưởng","icon":"gift","subject":"Bạn đã trúng phần quà trị giá 50 triệu đồng!","body":"Xin chúc mừng! Bạn là khách hàng may mắn được chọn để nhận giải thưởng đặc biệt trị giá 50 triệu đồng.\n\nNhấn ngay vào liên kết để nhận thưởng miễn phí. Cơ hội nhận quà chỉ còn trong hôm nay!"},
+  {"id":"meeting","lang":"en","title":"Team meeting","icon":"calendar","subject":"Design review moved to Tuesday","body":"Hi Sam,\n\nCan we go over the latest drawings together on Tuesday morning? I have added the new floor plan to the project folder. Please bring your notes from last week.\n\nThanks,\nTaylor"},
+  {"id":"offer","lang":"en","title":"Special offer","icon":"tag","subject":"Today only! Save 80% on your next purchase","body":"You have been selected for an exclusive shopping offer. Get a free gift and a huge discount when you buy today.\n\nClick here to claim your deal before the sale ends!"},
+  {"id":"accents","lang":"vi","title":"Không dấu","icon":"type","subject":"Hen nhom chieu mai","body":"Chao cac ban,\n\nChieu mai nhom minh gap nhau o thu vien de sua bao cao va tap thuyet trinh nhe. Minh da cap nhat tai lieu tren thu muc chung.\n\nCam on moi nguoi!"}
+]

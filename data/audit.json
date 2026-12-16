@@ -1,0 +1,153 @@
+{
+  "seed": 42,
+  "spamassassin": {
+    "raw": 6046,
+    "empty": 1,
+    "duplicates": 198,
+    "kept": 5847,
+    "ham": 4091,
+    "spam": 1756,
+    "conflicting_rows": 0,
+    "cross_corpus_overlap": 0,
+    "raw_by_source": {
+      "easy_ham": 2500,
+      "easy_ham_2": 1400,
+      "hard_ham": 250,
+      "spam": 500,
+      "spam_2": 1396
+    },
+    "raw_ham": 4150,
+    "raw_spam": 1896,
+    "groups": 3540,
+    "largest_group": 52,
+    "split_counts": {
+      "dev": {
+        "0": 3273,
+        "1": 1405
+      },
+      "test": {
+        "0": 818,
+        "1": 351
+      }
+    },
+    "dev_folds": {
+      "0": {
+        "0": 654,
+        "1": 281
+      },
+      "1": {
+        "0": 654,
+        "1": 281
+      },
+      "2": {
+        "0": 656,
+        "1": 281
+      },
+      "3": {
+        "0": 654,
+        "1": 281
+      },
+      "4": {
+        "0": 655,
+        "1": 281
+      }
+    }
+  },
+  "vietnamese": {
+    "raw": 6325,
+    "empty": 213,
+    "duplicates": 1321,
+    "conflicting_rows": 236,
+    "kept": 4555,
+    "ham": 2864,
+    "spam": 1691,
+    "cross_corpus_overlap": 0,
+    "raw_by_source": {
+      "vi_corpus": 6325
+    },
+    "raw_ham": 4405,
+    "raw_spam": 1920,
+    "groups": 1930,
+    "largest_group": 703,
+    "split_counts": {
+      "dev": {
+        "0": 2325,
+        "1": 1352
+      },
+      "test": {
+        "0": 539,
+        "1": 339
+      }
+    },
+    "dev_folds": {
+      "0": {
+        "0": 705,
+        "1": 270
+      },
+      "1": {
+        "1": 271,
+        "0": 405
+      },
+      "2": {
+        "1": 271,
+        "0": 406
+      },
+      "3": {
+        "0": 405,
+        "1": 270
+      },
+      "4": {
+        "1": 270,
+        "0": 404
+      }
+    }
+  },
+  "vi_support": {
+    "raw": 1947,
+    "duplicates": 219,
+    "kept": 1728,
+    "ham": 714,
+    "spam": 1014,
+    "empty": 0,
+    "conflicting_rows": 0,
+    "cross_corpus_overlap": 0,
+    "raw_by_source": {
+      "vi_synthetic": 1947
+    },
+    "raw_ham": 741,
+    "raw_spam": 1206,
+    "near_overlap": 0
+  },
+  "enron1": {
+    "raw": 5172,
+    "empty": 17,
+    "duplicates": 509,
+    "kept": 4646,
+    "ham": 3185,
+    "spam": 1461,
+    "conflicting_rows": 0,
+    "cross_corpus_overlap": 0,
+    "raw_by_source": {
+      "enron1": 5172
+    },
+    "raw_ham": 3672,
+    "raw_spam": 1500
+  },
+  "vi_other": {
+    "raw": 250,
+    "duplicates": 4,
+    "kept": 244,
+    "ham": 97,
+    "spam": 147,
+    "empty": 0,
+    "conflicting_rows": 0,
+    "cross_corpus_overlap": 0,
+    "raw_by_source": {
+      "vi_other": 250
+    },
+    "raw_ham": 100,
+    "raw_spam": 150,
+    "near_overlap": 2
+  },
+  "unique_tokens_checked": 95244
+}
